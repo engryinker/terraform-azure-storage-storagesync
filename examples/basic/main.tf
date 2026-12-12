@@ -7,9 +7,11 @@ module "storagesync" {
 
   resource_group_name = "rg-example"
   location            = "eastus"
-  tags = {
-    environment = "dev"
-  }
+
+  workload    = "example"
+  env         = "dev"
+  owner       = "cloud-ops@copeland.com"
+  cost_center = "CC-7200"
 
   storage_sync_services = {} # see README Inputs table for the per-entry schema
   sync_groups           = {}
